@@ -22,7 +22,7 @@ Suggested GitHub repo name: annas-ollama-openwebui-stack
   - 80 -> 192.168.100.3:80
   - 443 -> 192.168.100.3:443
 
-## 3) Start Ollama + pull Gemma
+## 3) Start Ollama + pull Gemma 4
 
 Run:
 
@@ -33,8 +33,14 @@ ollama serve
 In another terminal:
 
 ```bash
-ollama pull gemma3:4b-it-qat
+ollama pull gemma4:e4b-it-q4_K_M
 ollama list
+```
+
+Expected model in `ollama list`:
+
+```bash
+gemma4:e4b-it-q4_K_M
 ```
 
 ## 4) Start Open WebUI

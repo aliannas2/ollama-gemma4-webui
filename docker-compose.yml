@@ -8,5 +8,6 @@ services:
     environment:
       - OLLAMA_BASE_URL=http://host.docker.internal:11434
       - WEBUI_AUTH=False
+      - DEFAULT_MODELS=gemma4:e4b-it-q4_K_M
     volumes:
       - ./data:/app/backend/data
